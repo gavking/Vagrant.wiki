@@ -1,3 +1,8 @@
+##Requirements for Vagrant
+
+Download and install VirtualBox. Do not open VirtualBox or create a virtual machine. This will be handled by Vagrant.  
+Download and install Vagrant. Linux package managers may install an older version so use the download page.
+
 ##Setting up a new vagrant box
 
 Go to http://www.vagrantbox.es/ to see all the available boxes and to get the URL for them
