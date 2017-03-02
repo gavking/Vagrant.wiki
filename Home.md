@@ -1,8 +1,4 @@
-##Useful Training Resources
-
-https://www.youtube.com/watch?v=crvJ2C7Hr_g
-
-##Setting up a new box
+##Setting up a new vagrant box
 
 Go to http://www.vagrantbox.es/ to see all the available boxes and to get the URL for them
 
